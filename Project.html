@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Muhammad Idrees Jokhio | Projects</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#0b0f1a;
+      color:#fff;
+    }
+
+    /* Update Bar */
+    .update-bar{
+      background:#0e1b2c;
+      color:#22ff6a;
+      text-align:center;
+      padding:8px;
+      font-size:14px;
+    }
+
+    /* Navbar */
+    .navbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 40px;
+    }
+
+    .navbar a{
+      color:#ccc;
+      margin-left:20px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .navbar a:hover{
+      color:#00f7ff;
+    }
+
+    /* Projects */
+    .projects{
+      padding:60px 40px;
+    }
+
+    .projects h1{
+      text-align:center;
+      color:#00f7ff;
+      margin-bottom:40px;
+    }
+
+    .project-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+      gap:30px;
+    }
+
+    .project-card{
+      background:#0f1a2b;
+      padding:25px;
+      border-radius:12px;
+      box-shadow:0 0 25px rgba(0,255,255,0.08);
+    }
+
+    .project-card h2{
+      color:#00f7ff;
+      margin-bottom:10px;
+    }
+
+    .project-card p{
+      color:#bbb;
+      margin-bottom:15px;
+      line-height:1.6;
+    }
+
+    .project-card h4{
+      margin:10px 0;
+      color:#fff;
+    }
+
+    .project-card ul{
+      margin-left:18px;
+      margin-bottom:15px;
+    }
+
+    .project-card ul li{
+      color:#ccc;
+      margin:6px 0;
+    }
+
+    /* Footer */
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#050812;
+      color:#777;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Update Bar -->
+  <div class="update-bar">
+    Latest Update: Student Mart, Electricity Billing & Car Showroom Projects Live
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h2 class="logo">MIJ</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="project.html">Projects</a>
+      <a href="media.html">Media</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Projects -->
+  <section class="projects">
+    <h1>My Projects</h1>
+
+    <div class="project-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card">
+        <h2>Student Mart</h2>
+        <p>
+          A desktop-based management system for students to purchase bags,
+          books, and stationery items.
+        </p>
+
+        <h4>Key Features</h4>
+        <ul>
+          <li>Login system with authentication</li>
+          <li>Add / Update / Delete products</li>
+          <li>Billing module with auto calculation</li>
+          <li>Invoice printing</li>
+          <li>Search & filtering</li>
+        </ul>
+
+        <h4>Technologies</h4>
+        <ul>
+          <li>Java</li>
+          <li>JDBC</li>
+          <li>MySQL</li>
+          <li>NetBeans</li>
+        </ul>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <h2>Electricity Billing System</h2>
+        <p>
+          A Java-based billing system that calculates electricity bills
+          automatically using database records.
+        </p>
+
+        <h4>Key Features</h4>
+        <ul>
+          <li>Admin login</li>
+          <li>Consumer management</li>
+          <li>Automatic bill generation</li>
+          <li>Payment status tracking</li>
+        </ul>
+
+        <h4>Technologies</h4>
+        <ul>
+          <li>Java (Swing)</li>
+          <li>MySQL</li>
+          <li>NetBeans IDE</li>
+        </ul>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <h2>Car Showroom Management</h2>
+        <p>
+          A complete showroom management system for handling cars,
+          employees, and sales.
+        </p>
+
+        <h4>Key Features</h4>
+        <ul>
+          <li>Showroom management</li>
+          <li>Employee management</li>
+          <li>Car inventory</li>
+          <li>Sales & invoice generation</li>
+        </ul>
+
+        <h4>Technologies</h4>
+        <ul>
+          <li>Java</li>
+          <li>MySQL</li>
+          <li>NetBeans</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Muhammad Idrees Jokhio | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
